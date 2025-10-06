@@ -1,0 +1,36 @@
+{
+    "name": "Gob!",
+    "short_name": "Gob",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#FFEC66",
+    "theme_color": "#9933CC",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "/logo/gob-512.png",
+            "type": "image/png",
+            "sizes": "512x512"
+        },
+        {
+            "src": "/logo/gob-1024.png",
+            "type": "image/png",
+            "sizes": "1024x1024"
+        },
+        {
+            "src": "/logo/gob-384.png",
+            "type": "image/png",
+            "sizes": "384x384"
+        },
+        {
+            "src": "/logo/gob-192.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "/logo/gob-128.png",
+            "type": "image/png",
+            "sizes": "128x128"
+        }
+    ]
+}
